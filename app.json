@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "receipe-app",
+    "name": "LeftoverChef",
     "slug": "receipe-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,19 +8,21 @@
     "scheme": "receipeapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "bundleIdentifier": "com.leftoverchef.app",
+      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#047857",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.leftoverchef.app"
     },
     "web": {
-      "output": "static",
+      "output": "server",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -28,9 +30,18 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#047857",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 200
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "LeftoverChef uses your camera to photograph your ingredients so it can suggest recipes.",
+          "photosPermission": "LeftoverChef reads the photo you pick to recognise your ingredients.",
+          "microphonePermission": false
         }
       ]
     ],

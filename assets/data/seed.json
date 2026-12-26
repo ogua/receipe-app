@@ -1,0 +1,1728 @@
+{
+    "version": 2,
+    "dietaryTags": [
+        {
+            "name": "Vegetarian",
+            "type": "diet",
+            "slug": "vegetarian"
+        },
+        {
+            "name": "Vegan",
+            "type": "diet",
+            "slug": "vegan"
+        },
+        {
+            "name": "Halal",
+            "type": "diet",
+            "slug": "halal"
+        },
+        {
+            "name": "Gluten-Free",
+            "type": "diet",
+            "slug": "gluten-free"
+        },
+        {
+            "name": "Contains Peanuts",
+            "type": "allergen",
+            "slug": "contains-peanuts"
+        },
+        {
+            "name": "Contains Shellfish",
+            "type": "allergen",
+            "slug": "contains-shellfish"
+        },
+        {
+            "name": "Contains Dairy",
+            "type": "allergen",
+            "slug": "contains-dairy"
+        },
+        {
+            "name": "Contains Eggs",
+            "type": "allergen",
+            "slug": "contains-eggs"
+        }
+    ],
+    "categories": [
+        {
+            "name": "Soup",
+            "slug": "soup"
+        },
+        {
+            "name": "Stew",
+            "slug": "stew"
+        },
+        {
+            "name": "Rice Dish",
+            "slug": "rice-dish"
+        },
+        {
+            "name": "Swallow & Staple",
+            "slug": "swallow-staple"
+        },
+        {
+            "name": "Breakfast",
+            "slug": "breakfast"
+        },
+        {
+            "name": "Snack",
+            "slug": "snack"
+        },
+        {
+            "name": "Dessert",
+            "slug": "dessert"
+        },
+        {
+            "name": "Salad",
+            "slug": "salad"
+        }
+    ],
+    "ingredients": [
+        {
+            "name": "rice",
+            "group": "grain",
+            "aliases": [
+                "white rice",
+                "long grain rice",
+                "basmati rice",
+                "jasmine rice",
+                "brown rice",
+                "cooked rice"
+            ]
+        },
+        {
+            "name": "corn dough",
+            "group": "grain",
+            "aliases": [
+                "fermented corn dough"
+            ]
+        },
+        {
+            "name": "cassava dough",
+            "group": "grain",
+            "aliases": []
+        },
+        {
+            "name": "corn flour",
+            "group": "grain",
+            "aliases": [
+                "maize flour",
+                "cornmeal"
+            ]
+        },
+        {
+            "name": "millet flour",
+            "group": "grain",
+            "aliases": []
+        },
+        {
+            "name": "gari",
+            "group": "grain",
+            "aliases": [
+                "garri",
+                "cassava flakes"
+            ]
+        },
+        {
+            "name": "bread",
+            "group": "grain",
+            "aliases": []
+        },
+        {
+            "name": "spaghetti",
+            "group": "grain",
+            "aliases": [
+                "pasta"
+            ]
+        },
+        {
+            "name": "oats",
+            "group": "grain",
+            "aliases": [
+                "oatmeal"
+            ]
+        },
+        {
+            "name": "flour",
+            "group": "grain",
+            "aliases": [
+                "wheat flour",
+                "plain flour",
+                "all purpose flour"
+            ]
+        },
+        {
+            "name": "yam",
+            "group": "tuber",
+            "aliases": [
+                "puna yam"
+            ]
+        },
+        {
+            "name": "cassava",
+            "group": "tuber",
+            "aliases": []
+        },
+        {
+            "name": "plantain",
+            "group": "tuber",
+            "aliases": [
+                "ripe plantain",
+                "green plantain",
+                "plantains"
+            ]
+        },
+        {
+            "name": "cocoyam",
+            "group": "tuber",
+            "aliases": [
+                "taro"
+            ]
+        },
+        {
+            "name": "sweet potato",
+            "group": "tuber",
+            "aliases": [
+                "sweet potatoes"
+            ]
+        },
+        {
+            "name": "potato",
+            "group": "tuber",
+            "aliases": [
+                "irish potato",
+                "potatoes"
+            ]
+        },
+        {
+            "name": "black-eyed beans",
+            "group": "legume",
+            "aliases": [
+                "cowpea",
+                "beans",
+                "black eyed peas",
+                "black-eyed peas"
+            ]
+        },
+        {
+            "name": "groundnut paste",
+            "group": "legume",
+            "aliases": [
+                "groundnut butter"
+            ]
+        },
+        {
+            "name": "peanut butter",
+            "group": "legume",
+            "aliases": []
+        },
+        {
+            "name": "groundnut",
+            "group": "legume",
+            "aliases": [
+                "peanuts",
+                "roasted peanuts"
+            ]
+        },
+        {
+            "name": "egusi",
+            "group": "legume",
+            "aliases": [
+                "agushie",
+                "melon seeds"
+            ]
+        },
+        {
+            "name": "tomato",
+            "group": "vegetable",
+            "aliases": [
+                "tomatoes",
+                "fresh tomato",
+                "roma tomato"
+            ]
+        },
+        {
+            "name": "onion",
+            "group": "vegetable",
+            "aliases": [
+                "onions",
+                "red onion",
+                "white onion",
+                "spring onion"
+            ]
+        },
+        {
+            "name": "garden egg",
+            "group": "vegetable",
+            "aliases": [
+                "african eggplant"
+            ]
+        },
+        {
+            "name": "eggplant",
+            "group": "vegetable",
+            "aliases": [
+                "aubergine"
+            ]
+        },
+        {
+            "name": "okra",
+            "group": "vegetable",
+            "aliases": [
+                "okro"
+            ]
+        },
+        {
+            "name": "kontomire",
+            "group": "vegetable",
+            "aliases": [
+                "cocoyam leaves",
+                "taro leaves"
+            ]
+        },
+        {
+            "name": "spinach",
+            "group": "vegetable",
+            "aliases": [
+                "baby spinach"
+            ]
+        },
+        {
+            "name": "cabbage",
+            "group": "vegetable",
+            "aliases": []
+        },
+        {
+            "name": "carrot",
+            "group": "vegetable",
+            "aliases": [
+                "carrots"
+            ]
+        },
+        {
+            "name": "green pepper",
+            "group": "vegetable",
+            "aliases": [
+                "bell pepper",
+                "sweet pepper"
+            ]
+        },
+        {
+            "name": "chilli pepper",
+            "group": "vegetable",
+            "aliases": [
+                "chili pepper",
+                "hot pepper",
+                "chilli",
+                "pepper",
+                "kpakpo shito",
+                "chillies",
+                "chili",
+                "peppers",
+                "pepe"
+            ]
+        },
+        {
+            "name": "scotch bonnet",
+            "group": "vegetable",
+            "aliases": [
+                "habanero"
+            ]
+        },
+        {
+            "name": "ginger",
+            "group": "vegetable",
+            "aliases": [
+                "fresh ginger"
+            ]
+        },
+        {
+            "name": "garlic",
+            "group": "vegetable",
+            "aliases": [
+                "garlic cloves",
+                "garlic clove"
+            ]
+        },
+        {
+            "name": "ayoyo leaves",
+            "group": "vegetable",
+            "aliases": [
+                "jute leaves",
+                "ewedu"
+            ]
+        },
+        {
+            "name": "lettuce",
+            "group": "vegetable",
+            "aliases": []
+        },
+        {
+            "name": "cucumber",
+            "group": "vegetable",
+            "aliases": []
+        },
+        {
+            "name": "green beans",
+            "group": "vegetable",
+            "aliases": []
+        },
+        {
+            "name": "sweet corn",
+            "group": "vegetable",
+            "aliases": [
+                "corn"
+            ]
+        },
+        {
+            "name": "sorghum leaves",
+            "group": "vegetable",
+            "aliases": [
+                "waakye leaves",
+                "millet leaves"
+            ]
+        },
+        {
+            "name": "chicken",
+            "group": "protein",
+            "aliases": [
+                "chicken breast",
+                "chicken thighs",
+                "whole chicken",
+                "chicken wings",
+                "chicken legs",
+                "drumsticks"
+            ]
+        },
+        {
+            "name": "beef",
+            "group": "protein",
+            "aliases": [
+                "beef chunks",
+                "minced beef",
+                "ground beef"
+            ]
+        },
+        {
+            "name": "goat meat",
+            "group": "protein",
+            "aliases": [
+                "goat",
+                "chevon"
+            ]
+        },
+        {
+            "name": "smoked fish",
+            "group": "protein",
+            "aliases": [
+                "smoked mackerel",
+                "smoked herring"
+            ]
+        },
+        {
+            "name": "koobi",
+            "group": "protein",
+            "aliases": [
+                "salted tilapia",
+                "salted fish"
+            ]
+        },
+        {
+            "name": "fried fish",
+            "group": "protein",
+            "aliases": []
+        },
+        {
+            "name": "tilapia",
+            "group": "protein",
+            "aliases": []
+        },
+        {
+            "name": "mackerel",
+            "group": "protein",
+            "aliases": []
+        },
+        {
+            "name": "salmon",
+            "group": "protein",
+            "aliases": [
+                "salmon fillet"
+            ]
+        },
+        {
+            "name": "tuna",
+            "group": "protein",
+            "aliases": [
+                "canned tuna"
+            ]
+        },
+        {
+            "name": "egg",
+            "group": "protein",
+            "aliases": [
+                "eggs",
+                "boiled egg",
+                "egg yolk"
+            ]
+        },
+        {
+            "name": "corned beef",
+            "group": "protein",
+            "aliases": []
+        },
+        {
+            "name": "sausage",
+            "group": "protein",
+            "aliases": [
+                "sausages"
+            ]
+        },
+        {
+            "name": "shrimp",
+            "group": "protein",
+            "aliases": [
+                "prawns"
+            ]
+        },
+        {
+            "name": "crab",
+            "group": "protein",
+            "aliases": []
+        },
+        {
+            "name": "milk",
+            "group": "dairy",
+            "aliases": [
+                "fresh milk"
+            ]
+        },
+        {
+            "name": "evaporated milk",
+            "group": "dairy",
+            "aliases": [
+                "ideal milk"
+            ]
+        },
+        {
+            "name": "cheese",
+            "group": "dairy",
+            "aliases": [
+                "cheddar cheese"
+            ]
+        },
+        {
+            "name": "butter",
+            "group": "dairy",
+            "aliases": []
+        },
+        {
+            "name": "yoghurt",
+            "group": "dairy",
+            "aliases": [
+                "yogurt",
+                "greek yogurt"
+            ]
+        },
+        {
+            "name": "palm oil",
+            "group": "oil",
+            "aliases": [
+                "red oil",
+                "zomi"
+            ]
+        },
+        {
+            "name": "vegetable oil",
+            "group": "oil",
+            "aliases": [
+                "cooking oil",
+                "oil",
+                "frying oil"
+            ]
+        },
+        {
+            "name": "sunflower oil",
+            "group": "oil",
+            "aliases": []
+        },
+        {
+            "name": "coconut oil",
+            "group": "oil",
+            "aliases": []
+        },
+        {
+            "name": "olive oil",
+            "group": "oil",
+            "aliases": []
+        },
+        {
+            "name": "salt",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "black pepper",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "curry powder",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "bay leaf",
+            "group": "spice",
+            "aliases": [
+                "bay leaves"
+            ]
+        },
+        {
+            "name": "nutmeg",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "dawadawa",
+            "group": "spice",
+            "aliases": [
+                "locust beans",
+                "dawa dawa"
+            ]
+        },
+        {
+            "name": "shito",
+            "group": "spice",
+            "aliases": [
+                "black pepper sauce"
+            ]
+        },
+        {
+            "name": "tomato paste",
+            "group": "spice",
+            "aliases": [
+                "tomato puree",
+                "tin tomato",
+                "tomato puree paste"
+            ]
+        },
+        {
+            "name": "soy sauce",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "stock cube",
+            "group": "spice",
+            "aliases": [
+                "bouillon cube",
+                "maggi cube",
+                "seasoning cube",
+                "stock",
+                "seasoning",
+                "knorr",
+                "maggi",
+                "bouillon"
+            ]
+        },
+        {
+            "name": "thyme",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "rosemary",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "cinnamon",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "sugar",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "honey",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "lemon",
+            "group": "spice",
+            "aliases": [
+                "lemon juice"
+            ]
+        },
+        {
+            "name": "lime",
+            "group": "spice",
+            "aliases": [
+                "lime juice"
+            ]
+        },
+        {
+            "name": "baking powder",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "coconut milk",
+            "group": "spice",
+            "aliases": []
+        },
+        {
+            "name": "prekese",
+            "group": "spice",
+            "aliases": [
+                "aidan fruit"
+            ]
+        }
+    ],
+    "substitutions": [
+        [
+            "groundnut paste",
+            "peanut butter"
+        ],
+        [
+            "peanut butter",
+            "groundnut paste"
+        ],
+        [
+            "kontomire",
+            "spinach"
+        ],
+        [
+            "spinach",
+            "kontomire"
+        ],
+        [
+            "goat meat",
+            "beef"
+        ],
+        [
+            "beef",
+            "goat meat"
+        ],
+        [
+            "beef",
+            "chicken"
+        ],
+        [
+            "chicken",
+            "beef"
+        ],
+        [
+            "koobi",
+            "smoked fish"
+        ],
+        [
+            "vegetable oil",
+            "sunflower oil"
+        ],
+        [
+            "sunflower oil",
+            "vegetable oil"
+        ],
+        [
+            "garden egg",
+            "eggplant"
+        ],
+        [
+            "eggplant",
+            "garden egg"
+        ],
+        [
+            "corn dough",
+            "corn flour"
+        ],
+        [
+            "corn flour",
+            "corn dough"
+        ],
+        [
+            "chilli pepper",
+            "scotch bonnet"
+        ],
+        [
+            "scotch bonnet",
+            "chilli pepper"
+        ],
+        [
+            "evaporated milk",
+            "milk"
+        ],
+        [
+            "milk",
+            "evaporated milk"
+        ]
+    ],
+    "recipes": [
+        {
+            "name": "Jollof Rice",
+            "slug": "jollof-rice",
+            "category": "rice-dish",
+            "description": "The iconic West African one-pot rice dish simmered in a rich, spiced tomato sauce.",
+            "steps": [
+                "Blend the tomatoes, half the onion, ginger, garlic and chilli pepper into a smooth paste.",
+                "Heat the oil and fry the remaining sliced onion until golden, then stir in the tomato paste and cook for 3 minutes.",
+                "Add the blended mixture, bay leaves and stock, and simmer for 10 minutes until the sauce thickens.",
+                "Stir in the washed rice, cover with foil and a lid, and cook on low heat for 30 minutes, stirring occasionally.",
+                "Add the cooked chicken if using, fluff the rice and serve hot."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 420,
+            "proteinG": 12,
+            "carbsG": 68,
+            "fatG": 11,
+            "prepMinutes": 20,
+            "cookMinutes": 45,
+            "tags": [],
+            "ingredients": [
+                {
+                    "name": "rice",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 4,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato paste",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "vegetable oil",
+                    "quantity": 0.25,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "ginger",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "garlic",
+                    "quantity": 3,
+                    "unit": "cloves",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "bay leaf",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": true
+                },
+                {
+                    "name": "chicken",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Waakye",
+            "slug": "waakye",
+            "category": "rice-dish",
+            "description": "Rice and beans cooked with dried sorghum leaves, giving the dish its signature reddish-brown colour.",
+            "steps": [
+                "Soak the black-eyed beans for 2 hours, then boil with the sorghum leaves for 30 minutes until nearly tender.",
+                "Add the washed rice, sliced onion and salt, topping up the water to just cover everything.",
+                "Cook on medium heat until the rice and beans are soft and the water is absorbed.",
+                "Remove the sorghum leaves and serve with shito, gari or your favourite sides."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 380,
+            "proteinG": 13,
+            "carbsG": 72,
+            "fatG": 4,
+            "prepMinutes": 15,
+            "cookMinutes": 60,
+            "tags": [
+                "vegetarian",
+                "vegan",
+                "gluten-free"
+            ],
+            "ingredients": [
+                {
+                    "name": "rice",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "black-eyed beans",
+                    "quantity": 1,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "sorghum leaves",
+                    "quantity": 4,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "salt",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Groundnut Soup",
+            "slug": "groundnut-soup",
+            "category": "soup",
+            "description": "A creamy, nutty soup (nkate nkwan) made from groundnut paste, typically served with rice balls or fufu.",
+            "steps": [
+                "Season the chicken with ginger, garlic and salt, then steam for 10 minutes.",
+                "Whisk the groundnut paste with 2 cups of warm water until smooth and add to the pot.",
+                "Add the whole tomatoes, onion and chilli pepper and simmer for 20 minutes.",
+                "Remove, blend and return the vegetables, then simmer gently until oil rises to the surface.",
+                "Adjust the seasoning and serve hot with rice balls or fufu."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 520,
+            "proteinG": 32,
+            "carbsG": 18,
+            "fatG": 36,
+            "prepMinutes": 20,
+            "cookMinutes": 50,
+            "tags": [
+                "contains-peanuts"
+            ],
+            "ingredients": [
+                {
+                    "name": "groundnut paste",
+                    "quantity": 1,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "chicken",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 3,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "ginger",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "garlic",
+                    "quantity": 2,
+                    "unit": "cloves",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Fufu with Light Soup",
+            "slug": "fufu-with-light-soup",
+            "category": "swallow-staple",
+            "description": "Pounded cassava and plantain served in a light, spicy tomato-based soup with tender goat meat.",
+            "steps": [
+                "Season the goat meat and steam with half the onion and ginger for 15 minutes.",
+                "Add the tomatoes, garden eggs, remaining onion and chilli, plus 4 cups of water, and simmer for 20 minutes.",
+                "Remove, blend and strain the vegetables back into the soup, then simmer until the meat is tender.",
+                "Boil the cassava and plantain, then pound until smooth and elastic.",
+                "Shape the fufu into balls and serve in bowls with the hot light soup."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 610,
+            "proteinG": 28,
+            "carbsG": 85,
+            "fatG": 16,
+            "prepMinutes": 25,
+            "cookMinutes": 70,
+            "tags": [],
+            "ingredients": [
+                {
+                    "name": "cassava",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "plantain",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "goat meat",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 4,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "ginger",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "garden egg",
+                    "quantity": 3,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Banku with Okro Stew",
+            "slug": "banku-with-okro-stew",
+            "category": "swallow-staple",
+            "description": "Fermented corn and cassava dough balls served with a rich, viscous okro stew.",
+            "steps": [
+                "Mix the corn dough and cassava dough with water and cook over medium heat, stirring vigorously until smooth and stretchy, about 20 minutes.",
+                "In a separate pot, heat the palm oil and fry the onion until soft.",
+                "Add the tomatoes, chopped okra, smoked fish and crab if using, and simmer for 15 minutes.",
+                "Season to taste and serve the banku with the okro stew."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 540,
+            "proteinG": 24,
+            "carbsG": 74,
+            "fatG": 18,
+            "prepMinutes": 15,
+            "cookMinutes": 45,
+            "tags": [
+                "contains-shellfish"
+            ],
+            "ingredients": [
+                {
+                    "name": "corn dough",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "cassava dough",
+                    "quantity": 200,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "okra",
+                    "quantity": 10,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "palm oil",
+                    "quantity": 3,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "smoked fish",
+                    "quantity": 200,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "crab",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Kontomire Stew",
+            "slug": "kontomire-stew",
+            "category": "stew",
+            "description": "Palava sauce — cocoyam leaves simmered with egusi and smoked fish in palm oil.",
+            "steps": [
+                "Wash and roughly chop the kontomire leaves, then blanch for 5 minutes and drain.",
+                "Heat the palm oil and fry the onion and tomatoes until soft.",
+                "Grind the egusi with a little water, add to the pot and cook for 10 minutes, stirring.",
+                "Add the blanched kontomire, flaked smoked fish and koobi if using, and simmer for 15 minutes.",
+                "Serve with boiled yam, plantain or rice."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 450,
+            "proteinG": 22,
+            "carbsG": 14,
+            "fatG": 34,
+            "prepMinutes": 20,
+            "cookMinutes": 40,
+            "tags": [],
+            "ingredients": [
+                {
+                    "name": "kontomire",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "palm oil",
+                    "quantity": 4,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "egusi",
+                    "quantity": 0.5,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "smoked fish",
+                    "quantity": 200,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "koobi",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Red Red",
+            "slug": "red-red",
+            "category": "stew",
+            "description": "Black-eyed bean stew cooked in palm oil, served with fried ripe plantain.",
+            "steps": [
+                "Boil the black-eyed beans until tender, about 40 minutes, and drain.",
+                "Heat the palm oil, fry the onion and ginger, then add the tomatoes and cook down for 10 minutes.",
+                "Stir in the beans and smoked fish if using, and simmer for 10 minutes.",
+                "Slice and fry the ripe plantains until golden.",
+                "Serve the bean stew with the fried plantain and a sprinkle of gari if desired."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 480,
+            "proteinG": 16,
+            "carbsG": 62,
+            "fatG": 20,
+            "prepMinutes": 15,
+            "cookMinutes": 60,
+            "tags": [
+                "vegetarian"
+            ],
+            "ingredients": [
+                {
+                    "name": "black-eyed beans",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "palm oil",
+                    "quantity": 3,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "plantain",
+                    "quantity": 3,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 3,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "ginger",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "smoked fish",
+                    "quantity": 100,
+                    "unit": "g",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Kelewele",
+            "slug": "kelewele",
+            "category": "snack",
+            "description": "Spicy fried plantain cubes seasoned with ginger, chilli and nutmeg — a beloved street food.",
+            "steps": [
+                "Peel the ripe plantains and cut into bite-sized cubes.",
+                "Blend the ginger, onion, chilli pepper and nutmeg with a splash of water into a marinade.",
+                "Toss the plantain cubes in the marinade and rest for 10 minutes.",
+                "Deep-fry in hot oil until deep golden brown and crisp at the edges.",
+                "Drain and serve hot, optionally with roasted groundnuts."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 320,
+            "proteinG": 2.5,
+            "carbsG": 52,
+            "fatG": 13,
+            "prepMinutes": 15,
+            "cookMinutes": 15,
+            "tags": [
+                "vegetarian",
+                "vegan",
+                "gluten-free"
+            ],
+            "ingredients": [
+                {
+                    "name": "plantain",
+                    "quantity": 4,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "ginger",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "nutmeg",
+                    "quantity": 0.5,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "name": "vegetable oil",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Garden Egg Stew",
+            "slug": "garden-egg-stew",
+            "category": "stew",
+            "description": "A hearty stew of garden eggs mashed into palm oil with smoked fish, often topped with boiled eggs.",
+            "steps": [
+                "Boil the garden eggs until soft, then peel and mash lightly.",
+                "Heat the palm oil and fry the onion until translucent, then add the tomatoes and cook for 10 minutes.",
+                "Stir in the mashed garden eggs and flaked smoked fish and simmer for 15 minutes.",
+                "Top with sliced boiled eggs if using and serve with boiled yam or plantain."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 390,
+            "proteinG": 18,
+            "carbsG": 20,
+            "fatG": 28,
+            "prepMinutes": 15,
+            "cookMinutes": 40,
+            "tags": [
+                "contains-eggs"
+            ],
+            "ingredients": [
+                {
+                    "name": "garden egg",
+                    "quantity": 6,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "palm oil",
+                    "quantity": 4,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 3,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "smoked fish",
+                    "quantity": 150,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "egg",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Tuo Zaafi",
+            "slug": "tuo-zaafi",
+            "category": "swallow-staple",
+            "description": "A smooth northern Ghanaian staple made from corn flour, served with ayoyo (jute leaf) soup.",
+            "steps": [
+                "Boil the beef with dawadawa and seasonings until tender.",
+                "Boil the ayoyo leaves briefly until they release their characteristic viscous texture, then blend lightly.",
+                "Mix the corn flour with water into a slurry, add to boiling water and stir vigorously until thick and smooth.",
+                "Simmer the tuo on low heat for 10 minutes, then shape into portions.",
+                "Serve the tuo zaafi with the ayoyo soup and beef."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 470,
+            "proteinG": 26,
+            "carbsG": 64,
+            "fatG": 12,
+            "prepMinutes": 20,
+            "cookMinutes": 60,
+            "tags": [],
+            "ingredients": [
+                {
+                    "name": "corn flour",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "ayoyo leaves",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "dawadawa",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "beef",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Kenkey with Shito",
+            "slug": "kenkey-with-shito",
+            "category": "swallow-staple",
+            "description": "Fermented corn dough dumplings steamed in corn husks, served with fried fish and hot shito sauce.",
+            "steps": [
+                "Divide the fermented corn dough in half and cook one half with a little water into a stiff aflata.",
+                "Combine the aflata with the raw dough, season with salt and mix well.",
+                "Wrap portions in corn husks and steam for about 1 hour.",
+                "Serve the kenkey with fried fish, shito and freshly ground pepper with onion."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 510,
+            "proteinG": 22,
+            "carbsG": 82,
+            "fatG": 10,
+            "prepMinutes": 25,
+            "cookMinutes": 60,
+            "tags": [],
+            "ingredients": [
+                {
+                    "name": "corn dough",
+                    "quantity": 1,
+                    "unit": "kg",
+                    "optional": false
+                },
+                {
+                    "name": "shito",
+                    "quantity": 4,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "fried fish",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Mpotompoto",
+            "slug": "mpotompoto",
+            "category": "breakfast",
+            "description": "A comforting yam porridge (yam pottage) cooked soft with palm oil, tomatoes and smoked fish.",
+            "steps": [
+                "Peel and dice the yam into small cubes and boil with just enough water to cover.",
+                "Add the chopped onion, tomatoes, chilli and palm oil, and cook until the yam starts breaking down.",
+                "Stir in the flaked smoked fish and mash lightly to thicken the porridge.",
+                "Season with salt and simmer for 5 more minutes before serving warm."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 350,
+            "proteinG": 12,
+            "carbsG": 58,
+            "fatG": 9,
+            "prepMinutes": 15,
+            "cookMinutes": 35,
+            "tags": [],
+            "ingredients": [
+                {
+                    "name": "yam",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "palm oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "smoked fish",
+                    "quantity": 100,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "name": "chilli pepper",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Beans Stew with Gari",
+            "slug": "beans-stew-with-gari",
+            "category": "stew",
+            "description": "Slow-cooked black-eyed beans in a palm oil and tomato base, finished with a sprinkle of gari.",
+            "steps": [
+                "Boil the black-eyed beans until soft, about 45 minutes, and drain.",
+                "Heat the palm oil, fry the onion, then add the tomatoes and simmer into a thick sauce.",
+                "Add the beans, season and simmer together for 10 minutes.",
+                "Serve hot with gari sprinkled generously on top."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 430,
+            "proteinG": 17,
+            "carbsG": 66,
+            "fatG": 12,
+            "prepMinutes": 10,
+            "cookMinutes": 60,
+            "tags": [
+                "vegetarian",
+                "vegan"
+            ],
+            "ingredients": [
+                {
+                    "name": "black-eyed beans",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "palm oil",
+                    "quantity": 3,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "tomato",
+                    "quantity": 3,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "gari",
+                    "quantity": 0.5,
+                    "unit": "cups",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "name": "Angwamo",
+            "slug": "angwamo",
+            "category": "rice-dish",
+            "description": "Simple oiled rice fried with onions, traditionally paired with corned beef or fried egg.",
+            "steps": [
+                "Heat the oil in a heavy pot and fry the sliced onions until deeply golden.",
+                "Stir in the corned beef if using and cook for 2 minutes.",
+                "Add the washed rice and salt, stir to coat, then add water and cook until fluffy.",
+                "Serve topped with a fried egg and ground pepper if desired."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 410,
+            "proteinG": 10,
+            "carbsG": 62,
+            "fatG": 14,
+            "prepMinutes": 10,
+            "cookMinutes": 30,
+            "tags": [
+                "contains-eggs"
+            ],
+            "ingredients": [
+                {
+                    "name": "rice",
+                    "quantity": 2,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "vegetable oil",
+                    "quantity": 3,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "salt",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "name": "corned beef",
+                    "quantity": 1,
+                    "unit": "tins",
+                    "optional": true
+                },
+                {
+                    "name": "egg",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "name": "Ghanaian Fried Rice",
+            "slug": "ghanaian-fried-rice",
+            "category": "rice-dish",
+            "description": "Street-style fried rice with mixed vegetables, egg and soy sauce, often served with grilled chicken.",
+            "steps": [
+                "Cook the rice until just done and spread out to cool.",
+                "Scramble the eggs in a hot wok and set aside.",
+                "Stir-fry the diced carrot, green pepper and onion for 3 minutes.",
+                "Add the rice, soy sauce and seasonings, tossing over high heat.",
+                "Fold in the eggs and chicken if using, and serve hot."
+            ],
+            "cuisine": "Ghanaian",
+            "servings": 4,
+            "calories": 460,
+            "proteinG": 15,
+            "carbsG": 70,
+            "fatG": 13,
+            "prepMinutes": 15,
+            "cookMinutes": 25,
+            "tags": [
+                "contains-eggs"
+            ],
+            "ingredients": [
+                {
+                    "name": "rice",
+                    "quantity": 3,
+                    "unit": "cups",
+                    "optional": false
+                },
+                {
+                    "name": "carrot",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "green pepper",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "soy sauce",
+                    "quantity": 3,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "name": "egg",
+                    "quantity": 2,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "onion",
+                    "quantity": 1,
+                    "unit": "pieces",
+                    "optional": false
+                },
+                {
+                    "name": "chicken",
+                    "quantity": 300,
+                    "unit": "g",
+                    "optional": true
+                }
+            ]
+        }
+    ]
+}
